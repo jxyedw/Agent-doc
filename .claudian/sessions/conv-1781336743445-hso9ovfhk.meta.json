@@ -1,0 +1,23 @@
+{
+  "id": "conv-1781336743445-hso9ovfhk",
+  "providerId": "claude",
+  "title": "Verify raw articles ingested into wiki",
+  "titleGenerationStatus": "success",
+  "createdAt": 1781336743446,
+  "updatedAt": 1781339143920,
+  "lastResponseAt": 1781339143920,
+  "sessionId": "57fb7789-fbc8-4b08-9251-e64462e3399a",
+  "providerState": {
+    "providerSessionId": "57fb7789-fbc8-4b08-9251-e64462e3399a"
+  },
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 637,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 138880,
+    "contextWindow": 200000,
+    "contextTokens": 139517,
+    "percentage": 70,
+    "contextWindowIsAuthoritative": true
+  }
+}

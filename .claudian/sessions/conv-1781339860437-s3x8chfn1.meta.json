@@ -1,0 +1,23 @@
+{
+  "id": "conv-1781339860437-s3x8chfn1",
+  "providerId": "claude",
+  "title": "Explain link access capabilities",
+  "titleGenerationStatus": "success",
+  "createdAt": 1781339860438,
+  "updatedAt": 1781339975702,
+  "lastResponseAt": 1781339869414,
+  "sessionId": "e710dd5e-78a6-4e1e-9394-a99aaa96d567",
+  "providerState": {
+    "providerSessionId": "e710dd5e-78a6-4e1e-9394-a99aaa96d567"
+  },
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 113,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 22656,
+    "contextWindow": 200000,
+    "contextTokens": 22769,
+    "percentage": 11,
+    "contextWindowIsAuthoritative": true
+  }
+}

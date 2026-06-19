@@ -1,0 +1,20 @@
+# System files
+.DS_Store
+Thumbs.db
+.DocumentRevisions-V100
+
+# Obsidian workspace (user-specific state)
+.obsidian/workspace.json
+.obsidian/workspace
+.obsidian/workspace.json
+
+# Claude agent session data (if any)
+.claude/output*
+.claude/transcripts/
+.claude/logs/
+output/
+
+# Editor temp files
+*.swp
+*.swo
+*~

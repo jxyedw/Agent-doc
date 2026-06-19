@@ -1,0 +1,23 @@
+{
+  "id": "conv-1781359045278-gv6cmq7eu",
+  "providerId": "claude",
+  "title": "Summarize agent technical directions",
+  "titleGenerationStatus": "success",
+  "createdAt": 1781359045278,
+  "updatedAt": 1781855700605,
+  "lastResponseAt": 1781855700605,
+  "sessionId": "2a0c99c9-235b-46d2-9917-9edbfdeebb79",
+  "providerState": {
+    "providerSessionId": "2a0c99c9-235b-46d2-9917-9edbfdeebb79"
+  },
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 93409,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 0,
+    "contextWindow": 200000,
+    "contextTokens": 93409,
+    "percentage": 47,
+    "contextWindowIsAuthoritative": true
+  }
+}

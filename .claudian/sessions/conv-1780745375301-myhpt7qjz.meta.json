@@ -1,0 +1,23 @@
+{
+  "id": "conv-1780745375301-myhpt7qjz",
+  "providerId": "claude",
+  "title": "Research agent architectures from major AI labs",
+  "titleGenerationStatus": "success",
+  "createdAt": 1780745375301,
+  "updatedAt": 1781083340024,
+  "lastResponseAt": 1781083325491,
+  "sessionId": "4a48e553-4058-4f50-928c-4991a1d487c5",
+  "providerState": {
+    "providerSessionId": "4a48e553-4058-4f50-928c-4991a1d487c5"
+  },
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 541,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 216192,
+    "contextWindow": 200000,
+    "contextTokens": 216733,
+    "percentage": 100,
+    "contextWindowIsAuthoritative": true
+  }
+}

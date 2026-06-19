@@ -1,0 +1,22 @@
+{
+  "id": "conv-1780738048272-z6m2fmwin",
+  "providerId": "claude",
+  "title": "Greet in Chinese",
+  "titleGenerationStatus": "success",
+  "createdAt": 1780738048291,
+  "updatedAt": 1781083344155,
+  "lastResponseAt": 1780745303944,
+  "sessionId": "7e962a6f-99f3-4433-a897-dcf1797c0ef5",
+  "providerState": {
+    "providerSessionId": "7e962a6f-99f3-4433-a897-dcf1797c0ef5"
+  },
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 220,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 150144,
+    "contextWindow": 200000,
+    "contextTokens": 150364,
+    "percentage": 75
+  }
+}
